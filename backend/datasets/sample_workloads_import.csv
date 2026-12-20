@@ -1,0 +1,6 @@
+name,workload_type,cpu_demand_cores,compute_units,memory_gb,input_size_mb,priority,deadline_seconds
+Batch Cholesky Factorization,matrix_multiplication,6,520,18,640,4,105
+Telemetry Window Normalization,data_preprocessing,2,210,8,2100,2,135
+XGBoost Hyperparameter Sweep,model_training,8,910,30,1750,5,195
+Nightly Forecast Inference,batch_inference,2,155,6,520,3,65
+Orbital Ephemeris Refinement,scientific_analysis,6,690,46,2900,4,165

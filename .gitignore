@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backend runtime artifacts
+backend/orbit.db
+backend/orbit.db-journal
+backend/orbit.db-wal
+*.db
+backend/trained_models/*.joblib
+!backend/trained_models/.gitkeep
+backend/reports_output/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+.vite/
+
+# Environment / Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

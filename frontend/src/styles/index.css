@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-bg: #17131D;
+  --color-midnight-plum: #211A29;
+  --color-carbon-violet: #30263A;
+  --color-signal-coral: #F07861;
+  --color-solar-amber: #E7B65B;
+  --color-pale-mist: #E9E4EE;
+  --color-muted-lavender: #A99BB8;
+
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-deep: #17131D;
+  --bg-surface: #211A29;
+  --bg-elevated: #30263A;
+  --accent-coral: #F07861;
+  --accent-amber: #E7B65B;
+  --text-primary: #E9E4EE;
+  --text-muted: #A99BB8;
+  --border-subtle: rgba(169, 155, 184, 0.16);
+  --border-strong: rgba(169, 155, 184, 0.30);
+}
+
+html, body {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle scientific instrument grid backdrop */
+.instrument-grid {
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(240, 120, 97, 0.06), transparent 45%),
+    linear-gradient(to right, rgba(169, 155, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(169, 155, 184, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+.orbit-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+.orbit-panel-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+}
+
+.orbit-input {
+  background-color: #17131D;
+  border: 1px solid rgba(169, 155, 184, 0.22);
+  border-radius: 8px;
+  color: #E9E4EE;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.orbit-input:focus {
+  outline: none;
+  border-color: #F07861;
+  box-shadow: 0 0 0 2px rgba(240, 120, 97, 0.18);
+}
+
+/* Subtle orbital rotation keyframes */
+@keyframes orbit-spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes orbit-pulse-ring {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.75; }
+}
+
+.animate-orbit-slow {
+  transform-origin: center;
+  animation: orbit-spin-slow 90s linear infinite;
+}
+
+.animate-pulse-subtle {
+  animation: orbit-pulse-ring 3.6s ease-in-out infinite;
+}
+
+/* Custom slim scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #17131D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30263A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #473957;
+}
