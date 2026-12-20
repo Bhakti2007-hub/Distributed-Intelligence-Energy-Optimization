@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Distributed Intelligence & Energy Optimization Platform
 
 A computational platform for studying how distributed systems can coordinate energy resources, evaluate operating conditions, and make optimization decisions across interconnected networks.
@@ -117,3 +118,7 @@ GitHub: [Bhakti2007-hub](https://github.com/Bhakti2007-hub)
 ---
 
 *Built to explore the intersection of distributed computing, computational optimization, and energy systems.*
+=======
+# Distributed-Intelligence-Energy-Optimization
+A computational platform exploring distributed intelligence, energy resource modelling, and optimization strategies for efficient coordination of interconnected energy systems.
+>>>>>>> f5a2fe60abc3a192e922f0861ec2a392f6c81213
